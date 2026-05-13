@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ceolatto Corretor | Curadoria de Imóveis de Luxo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#735b2a",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#c4c6cd",
+                    "secondary-fixed": "#ffdea4",
+                    "on-primary-fixed": "#091d2e",
+                    "tertiary-fixed": "#e2e3dd",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1c1b1b",
+                    "tertiary": "#252724",
+                    "surface-variant": "#e5e2e1",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "on-secondary-container": "#785f2d",
+                    "background": "#fcf9f8",
+                    "surface-container-highest": "#e5e2e1",
+                    "primary-fixed-dim": "#b5c8df",
+                    "surface": "#fcf9f8",
+                    "on-tertiary-fixed": "#1a1c19",
+                    "inverse-on-surface": "#f3f0ef",
+                    "inverse-surface": "#313030",
+                    "on-secondary-fixed-variant": "#594314",
+                    "primary": "#162839",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#96a9be",
+                    "surface-container-high": "#eae7e7",
+                    "on-surface-variant": "#43474c",
+                    "surface-tint": "#4e6073",
+                    "on-secondary-fixed": "#261900",
+                    "on-background": "#1c1b1b",
+                    "surface-container": "#f0eded",
+                    "on-tertiary-fixed-variant": "#454743",
+                    "tertiary-fixed-dim": "#c6c7c1",
+                    "error-container": "#ffdad6",
+                    "outline": "#74777d",
+                    "secondary-container": "#fddb9e",
+                    "on-primary-fixed-variant": "#36485b",
+                    "primary-fixed": "#d1e4fb",
+                    "primary-container": "#2c3e50",
+                    "on-tertiary-container": "#a6a7a2",
+                    "surface-bright": "#fcf9f8",
+                    "inverse-primary": "#b5c8df",
+                    "secondary-fixed-dim": "#e3c287",
+                    "surface-container-low": "#f6f3f2",
+                    "tertiary-container": "#3b3d39",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "stack-sm": "12px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "headline-md-mobile": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "display-lg-mobile": ["Inter"],
+                    "title-sm": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "title-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/20 shadow-sm h-20 flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="real_estate_agent">real_estate_agent</span>
+<span class="font-headline-md-mobile md:text-headline-md font-bold tracking-tight text-primary">Ceolatto Corretor</span>
+</div>
+<nav class="hidden md:flex items-center gap-stack-md">
+<a class="text-secondary font-semibold border-b-2 border-secondary pb-1 font-body-md" href="#">Início</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#galeria">Imóveis</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#servicos">Serviços</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#sobre">Sobre</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-3 rounded-full font-label-caps hover:opacity-80 transition-all duration-300 active:scale-[0.98]" href="https://wa.me/5548998440323" target="_blank">
+            Falar com Especialista
+        </a>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[751px] flex items-center pt-20">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<img alt="" class="w-full h-full object-cover brightness-[0.4]" data-alt="A sprawling contemporary mansion with floor-to-ceiling glass walls, nestled in a lush green landscape under a twilight sky. The lighting is warm and golden, reflecting off a pristine infinity pool in the foreground. The overall mood is ultra-luxurious, exclusive, and serene, utilizing a rich palette of deep blues and architectural off-whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw1h8dtIaECww_cq23z0I15LPOajgx8Vb3t2xekh_uFySZDyTSLP4e251PBNe5OM-OkDLOEz0brxw91v-lHrgq1S101C93t3e7du1BP8zuxHHn5aadfdRFsfJNxsIwa9tAGpsGY2ub5kPF_E1Z8H4aA6QGr5exJtIF2IawVXA2lD96HFGPugI2jaZRRnSPgGbTsdzJmFDiHGkxTNaFZJA9O272NfKM0Byn1yymp71YFoWLEk2KbW-0j0C5jS89k2lZDuL0WBpu_ZE"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-3xl">
+<span class="inline-block bg-secondary-fixed text-on-secondary-fixed px-4 py-1 rounded-full font-label-caps mb-6">CURADORIA DE ALTO PADRÃO</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-white mb-6">O imóvel certo existe. Nós encontramos para você.</h1>
+<p class="font-body-lg text-surface-variant mb-10 max-w-xl">
+                        Especialistas em conectar pessoas extraordinárias a propriedades exclusivas. Uma experiência imobiliária guiada pela discrição, precisão e excelência técnica.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-secondary text-on-secondary px-8 py-5 rounded-lg font-title-sm text-center shadow-lg hover:opacity-90 transition-opacity flex items-center justify-center gap-2" href="https://wa.me/5548998440323">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                            Falar com Especialista no WhatsApp
+                        </a>
+<a class="border border-white/30 text-white backdrop-blur-md px-8 py-5 rounded-lg font-title-sm text-center hover:bg-white/10 transition-all" href="#galeria">
+                            Ver Portfólio
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Diferenciais: Bento Grid Inspired -->
+<section class="py-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md-mobile md:font-headline-md text-primary mb-4">Por que escolher a Ceolatto?</h2>
+<div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-10 bg-white rounded-xl shadow-sm border border-outline-variant/20 hover:shadow-md transition-all group">
+<div class="w-16 h-16 bg-primary-fixed rounded-2xl flex items-center justify-center mb-8 group-hover:bg-secondary transition-colors duration-300">
+<span class="material-symbols-outlined text-primary text-4xl group-hover:text-white" data-icon="star">star</span>
+</div>
+<h3 class="font-title-sm text-primary mb-4">Curadoria Exclusiva</h3>
+<p class="text-on-surface-variant font-body-md">Acesso antecipado a imóveis 'off-market' que não chegam aos portais tradicionais, garantindo privacidade e exclusividade.</p>
+</div>
+<div class="p-10 bg-white rounded-xl shadow-sm border border-outline-variant/20 hover:shadow-md transition-all group">
+<div class="w-16 h-16 bg-primary-fixed rounded-2xl flex items-center justify-center mb-8 group-hover:bg-secondary transition-colors duration-300">
+<span class="material-symbols-outlined text-primary text-4xl group-hover:text-white" data-icon="security">security</span>
+</div>
+<h3 class="font-title-sm text-primary mb-4">Investimento Seguro</h3>
+<p class="text-on-surface-variant font-body-md">Análise técnica rigorosa de documentação e viabilidade de mercado para assegurar que seu capital esteja em solo fértil.</p>
+</div>
+<div class="p-10 bg-white rounded-xl shadow-sm border border-outline-variant/20 hover:shadow-md transition-all group">
+<div class="w-16 h-16 bg-primary-fixed rounded-2xl flex items-center justify-center mb-8 group-hover:bg-secondary transition-colors duration-300">
+<span class="material-symbols-outlined text-primary text-4xl group-hover:text-white" data-icon="person_pin">person_pin</span>
+</div>
+<h3 class="font-title-sm text-primary mb-4">Atendimento Personalizado</h3>
+<p class="text-on-surface-variant font-body-md">Cada cliente é único. Nossa consultoria é desenhada sob medida para o seu estilo de vida e objetivos patrimoniais.</p>
+</div>
+</div>
+</section>
+<!-- Galeria de Imóveis: Luxury Grid -->
+<section class="py-stack-lg bg-surface-container-low" id="galeria">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<span class="font-label-caps text-secondary">SELEÇÃO PREMIUM</span>
+<h2 class="font-headline-md-mobile md:font-headline-md text-primary mt-2">Destaques do Portfólio</h2>
+</div>
+<a class="text-primary font-title-sm flex items-center gap-2 group" href="#">
+                        Ver todos os imóveis 
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Property Card 1 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-all">
+<div class="relative h-80 overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A minimalist architectural masterpiece villa with clean white lines, large glass windows reflecting a bright blue sky, and a manicured tropical garden. The atmosphere is high-key, sophisticated, and light-filled, capturing the essence of a modern luxury summer home under brilliant daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgMNfL09NDIs0HLYZwBIz3SaXdvrogn168P5xv4RM57c2F_ZuuS00jQhagEkhHFSlriMg4R9SUhE5Q3FW9HRHSB44IlDqxjFNqWNXeCsaraaxknIaClMkF1EXYmCQmt9OrB1m5sDM1azOMq-J8wclrewOrNpg95PFWDk1bImh5bhXdpc9D3ruBLEh5KOWRQsC0wsJogTSBE9zUqyizUU0hpE6rNuQsecg3zej_hkrTs01cpRBMJXygjeHWf4QECZYfr6vgLbiGTKE"/>
+<div class="absolute top-4 left-4 glass-card px-4 py-1 rounded-full text-primary font-label-caps text-xs">NOVO LANÇAMENTO</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-title-sm text-primary">Villa Contemporânea</h3>
+<span class="text-secondary font-bold">Sob Consulta</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<span class="flex items-center gap-1 text-sm"><span class="material-symbols-outlined text-lg" data-icon="bed">bed</span> 4 Suítes</span>
+<span class="flex items-center gap-1 text-sm"><span class="material-symbols-outlined text-lg" data-icon="straighten">straighten</span> 450m²</span>
+</div>
+<button class="w-full py-3 border border-primary text-primary rounded-lg font-label-caps hover:bg-primary hover:text-white transition-colors">DETALHES</button>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-all">
+<div class="relative h-80 overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An opulent residential interior featuring a grand living room with high ceilings, marble floors, and contemporary designer furniture. Large windows reveal a panoramic ocean view. The lighting is soft and cinematic, highlighting a palette of gold, beige, and graphite blue, creating a sense of ultimate prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLB-XlaOwWFsVigs0QBXkojMHhWHXHGuYaqAKDoCd2Zt8ww5et8t_p_RSKnG35miuHzmO5_MtCd5CtKnuPuBUjoQ-zgGGHuX0YJKWFfQ9kGXerbL0S8dAbLoNnw6r9OLmIcckk8RP4mwHvQROrvEcIZRlKCFp99VBa5yb_p5WYTVe_N-VkrwevG76AeIgX-CInjubqxBwczDw_OateS9fn4MybrPg9xuTi78cLLqrnEJ9D-InZaE_RyifnHCUsyvF022vJoZKCOcc"/>
+<div class="absolute top-4 left-4 glass-card px-4 py-1 rounded-full text-primary font-label-caps text-xs">VISTA MAR</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-title-sm text-primary">Residência Al Mare</h3>
+<span class="text-secondary font-bold">Sob Consulta</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<span class="flex items-center gap-1 text-sm"><span class="material-symbols-outlined text-lg" data-icon="bed">bed</span> 5 Suítes</span>
+<span class="flex items-center gap-1 text-sm"><span class="material-symbols-outlined text-lg" data-icon="straighten">straighten</span> 620m²</span>
+</div>
+<button class="w-full py-3 border border-primary text-primary rounded-lg font-label-caps hover:bg-primary hover:text-white transition-colors">DETALHES</button>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm group hover:shadow-xl transition-all">
+<div class="relative h-80 overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A modern designer kitchen and dining area with dark wood cabinetry, integrated high-end appliances, and a marble island. The space is illuminated by elegant pendant lights, creating an atmosphere of refined domestic luxury. The color scheme focuses on deep charcoals and warm beige tones in a bright, airy setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD63J4pTnAeXD5nnKieS47gvr2Wp_fnPezLL5-lFGdOjYYEP6vq9Ke3u4pd27sTiNjtwVfcK8DOgCX0Ag_95g-dAcM5Hl3AqBL4kYi6UhRoMVSY_Q1uYW8q3bjXGLXEPBoCv4A8DXvMLXlgHKFjsVz1L6TDFgblgXKOiCVUyRapL9Hqzm-2UfbAQB3qC3BAaEZjGWvmMVwZdjxTAkujY7pizwBHI32FzLZMePviZdsYzxP_e0d0LS3kVz1xvi4PoHpT6RN3u8t6Qpw"/>
+<div class="absolute top-4 left-4 glass-card px-4 py-1 rounded-full text-primary font-label-caps text-xs">MOBILIADO</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-title-sm text-primary">Apartamento Garden</h3>
+<span class="text-secondary font-bold">Sob Consulta</span>
+</div>
+<div class="flex gap-4 mb-6 text-on-surface-variant">
+<span class="flex items-center gap-1 text-sm"><span class="material-symbols-outlined text-lg" data-icon="bed">bed</span> 3 Suítes</span>
+<span class="flex items-center gap-1 text-sm"><span class="material-symbols-outlined text-lg" data-icon="straighten">straighten</span> 310m²</span>
+</div>
+<button class="w-full py-3 border border-primary text-primary rounded-lg font-label-caps hover:bg-primary hover:text-white transition-colors">DETALHES</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Serviços Section -->
+<section class="py-stack-lg" id="servicos">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="relative">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+<img alt="" class="w-full h-full object-cover" data-alt="A professional real estate consultant in a sharp charcoal suit standing in a bright, modern office with a view of a city skyline. He is presenting architectural plans on a digital tablet with confidence. The mood is professional, trust-inspiring, and high-end, utilizing a palette of corporate blues and neutral grays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5b3vH-V3UO7R7E_DMNE-7TAn1K2JhSKjFenI2wQgbrKdYtRRBTyhJGeagverFB7nZVSBF0IE_YFuHenTQj1u9pLDBw0lkMSjj_4D05dOMb2hXO9Y7pCie8aZUwRTD-8DS0AxAe1tGhQ0_M-z1fSXj2igM0iOges9DuJfS-eopaVqIzbSynRQzoKvg4SsKNNz204kMlWq1VU_n_TRMIIQ4xy2UsBYvucvx8M3hDthmW7pdN3ewGnpIn1Zmo88Eweb84k49ercqRoM"/>
+</div>
+<div class="absolute -bottom-10 -right-10 hidden md:block w-64 p-8 bg-secondary rounded-xl text-white shadow-xl">
+<p class="font-headline-md mb-2">15+</p>
+<p class="font-body-md opacity-80">Anos de experiência no mercado de alto luxo.</p>
+</div>
+</div>
+<div class="space-y-12 lg:pl-16">
+<div>
+<span class="font-label-caps text-secondary">EXPERTISE</span>
+<h2 class="font-headline-md text-primary mt-2">Soluções 360º para seu patrimônio imobiliário</h2>
+</div>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="shrink-0"><span class="material-symbols-outlined text-secondary text-3xl" data-icon="diamond">diamond</span></div>
+<div>
+<h4 class="font-title-sm text-primary mb-2">Venda de Imóveis de Luxo</h4>
+<p class="text-on-surface-variant font-body-md">Marketing estratégico e curadoria rigorosa para conectar vendedores e compradores qualificados.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0"><span class="material-symbols-outlined text-secondary text-3xl" data-icon="query_stats">query_stats</span></div>
+<div>
+<h4 class="font-title-sm text-primary mb-2">Consultoria Imobiliária</h4>
+<p class="text-on-surface-variant font-body-md">Análise profunda de tendências e ciclos de mercado para suporte em decisões estratégicas.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0"><span class="material-symbols-outlined text-secondary text-3xl" data-icon="account_balance">account_balance</span></div>
+<div>
+<h4 class="font-title-sm text-primary mb-2">Gestão de Patrimônio</h4>
+<p class="text-on-surface-variant font-body-md">Acompanhamento contínuo da valorização e rentabilidade do seu portfólio de imóveis.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof -->
+<section class="py-stack-lg bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<div class="flex justify-center gap-1 mb-4 text-secondary-fixed">
+<span class="material-symbols-outlined fill" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined fill" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h2 class="font-headline-md">O que nossos clientes dizem</h2>
+<p class="font-body-md opacity-70 mt-2">Avaliação 5 Estrelas no Google</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<div class="bg-primary-container p-8 rounded-xl border border-white/10 italic">
+<p class="font-body-lg mb-6">"O atendimento do Ceolatto superou todas as expectativas. Ele não apenas nos mostrou casas, ele entendeu nosso estilo de vida e encontrou a casa perfeita em tempo recorde."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed-dim"></div>
+<div>
+<p class="font-title-sm">Ricardo Mendes</p>
+<p class="text-xs opacity-60">Empresário</p>
+</div>
+</div>
+</div>
+<div class="bg-primary-container p-8 rounded-xl border border-white/10 italic">
+<p class="font-body-lg mb-6">"Profissionalismo impecável. A segurança que ele transmite no fechamento do negócio é o que diferencia o Ceolatto de qualquer outro corretor que já conheci."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed-dim"></div>
+<div>
+<p class="font-title-sm">Fernanda Silveira</p>
+<p class="text-xs opacity-60">Arquiteta</p>
+</div>
+</div>
+</div>
+<div class="bg-primary-container p-8 rounded-xl border border-white/10 italic">
+<p class="font-body-lg mb-6">"Uma curadoria que realmente respeita o nosso tempo. Cada imóvel apresentado tinha exatamente o perfil que estávamos buscando. Excelente consultoria."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed-dim"></div>
+<div>
+<p class="font-title-sm">Dr. André Vasconcelos</p>
+<p class="text-xs opacity-60">Médico</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-surface-container-high rounded-3xl overflow-hidden flex flex-col md:flex-row items-center">
+<div class="w-full md:w-1/2 p-12 md:p-20 text-center md:text-left">
+<h2 class="font-display-lg-mobile md:text-headline-md text-primary mb-6">Pronto para encontrar seu próximo refúgio?</h2>
+<p class="text-on-surface-variant font-body-lg mb-10">Estamos online agora para oferecer uma consultoria personalizada sem compromisso.</p>
+<a class="inline-flex items-center gap-3 bg-[#25D366] text-white px-10 py-5 rounded-full font-title-sm hover:scale-105 transition-transform duration-300 shadow-xl" href="https://wa.me/5548998440323">
+<span class="material-symbols-outlined" data-icon="phone_iphone">phone_iphone</span>
+                            (48) 99844-0323
+                        </a>
+<p class="mt-6 text-sm text-on-surface-variant flex items-center justify-center md:justify-start gap-2">
+<span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                            Atendimento disponível agora
+                        </p>
+</div>
+<div class="w-full md:w-1/2 h-80 md:h-[600px]">
+<img alt="" class="w-full h-full object-cover" data-alt="A close-up high-resolution shot of a modern, luxury building facade at night. The architectural lighting creates long shadows and highlights the premium textures of stone and wood. The overall aesthetic is mysterious yet inviting, showcasing extreme attention to detail and high-end construction quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWQIkJMSwGJCrw8pqflTUKBmaK1wv3gw0NkAihKozPurXU-D0vF9la_isuDvUN-PVVBrr2_V4QbKcq00hNbxFMQljp-ya4YzCz5Tcif2G4wjjQugfhxsk9J4cfiywZ8EwL2pdnb0EmQknrvh-RnYbwUIGbpaO2O0MtV48Vq6MgFONsy-LB-v8Rx9GxxRglp9RJKKVO1exf2wtyooEDOA2-_vJdR6x_q8uYyXJhFEdyHwdwt-Vi9U5kjBWD9RpjEcgumcZnb0b8wHA"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary border-t border-outline-variant/30 w-full py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start gap-stack-md mb-stack-lg">
+<div class="space-y-6 max-w-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-3xl" data-icon="real_estate_agent">real_estate_agent</span>
+<span class="font-headline-md-mobile text-white font-bold tracking-tight">Ceolatto Corretor</span>
+</div>
+<p class="text-on-primary/70 font-body-md">
+                        Transformando transações imobiliárias em experiências extraordinárias através de uma curadoria técnica e exclusiva.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors" href="#"><span class="material-symbols-outlined text-xl" data-icon="public">public</span></a>
+<a class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors" href="#"><span class="material-symbols-outlined text-xl" data-icon="camera">camera</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div>
+<h4 class="font-label-caps text-secondary-fixed-dim mb-6">EXPLORAR</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="#">Imóveis de Luxo</a></li>
+<li><a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="#">Sobre Nós</a></li>
+<li><a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="#">Consultoria</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-secondary-fixed-dim mb-6">SUPORTE</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="#">Privacidade</a></li>
+<li><a class="text-on-primary/70 hover:text-secondary-fixed transition-colors" href="#">Contato</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-stack-md border-t border-white/10 gap-4">
+<p class="font-body-md text-on-primary/50 text-center">© 2024 Ceolatto Corretor de Imóveis. Excelência em Curadoria Imobiliária.</p>
+<p class="font-body-md text-on-primary/50">CRECI/SC 00000-F</p>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp for Mobile/Web -->
+<a class="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center group" href="https://wa.me/5548998440323" target="_blank">
+<span class="absolute right-full mr-4 bg-white text-on-surface px-4 py-2 rounded-lg text-sm font-semibold opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-md">
+            Atendimento Exclusivo
+        </span>
+<svg fill="currentColor" height="32" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.031 6.172c-2.28 0-4.13 1.85-4.13 4.13 0 2.28 1.85 4.13 4.13 4.13 2.28 0 4.13-1.85 4.13-4.13 0-2.28-1.85-4.13-4.13-4.13zm0 6.758c-1.444 0-2.628-1.184-2.628-2.628s1.184-2.628 2.628-2.628 2.628 1.184 2.628 2.628-1.184 2.628-2.628 2.628z"></path>
+<path d="M12 2C6.477 2 2 6.477 2 12c0 1.891.528 3.655 1.438 5.161L2 22l4.981-1.393C8.42 21.492 10.136 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18c-1.634 0-3.165-.436-4.484-1.196l-.322-.185-2.981.834.848-2.883-.205-.339C4.1 15.025 3.5 13.572 3.5 12c0-4.687 3.813-8.5 8.5-8.5s8.5 3.813 8.5 8.5-3.813 8.5-8.5 8.5z"></path>
+</svg>
+</a>
+</body></html>
